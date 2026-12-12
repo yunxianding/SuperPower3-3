@@ -1,3 +1,89 @@
 <resources>
     <string name="app_name">SuperPower3-3</string>
+
+    <string name="title_today_powers">Today\'s Superpowers</string>
+    <string name="title_session">Power Session</string>
+    <string name="title_summary">Summary &amp; Charts</string>
+    <string name="dialog_select_powers_title">Choose up to 3 Superpowers</string>
+
+    <string name="power_focused">SuperFocused</string>
+    <string name="power_focused_desc">Needing to lock in for an important task? I got you!</string>
+
+    <string name="power_confident">SuperConfident</string>
+    <string name="power_confident_desc">Feeling nervous? Take a breathwork to be super confident!</string>
+
+    <string name="power_fun">SuperFun</string>
+    <string name="power_fun_desc">Feeling super boring? Look for fun things to do!</string>
+
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_choose_powers">Pick Today\'s 3</string>
+    <string name="action_view_stats">Stats</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+
+    <string name="label_daily_limit">3h daily limit</string>
+    <string name="label_remaining_fmt">%1$s left today</string>
+    <string name="label_used_fmt">Used: %1$s</string>
+    <string name="label_tab_daily">Daily</string>
+    <string name="label_tab_monthly">Monthly</string>
+    <string name="label_tab_yearly">Yearly</string>
+
+    <string name="location_unavailable">Location unavailable — showing general ideas</string>
+    <string name="error_max_three_powers">You can choose at most 3 superpowers per day.</string>
+    <string name="error_daily_cap_reached">3-hour daily limit reached for this superpower.</string>
+
+    <string name="confident_welcome_prompt">Ready to be super confident for whatever task is waiting for you? Let me guide you through a breathwork that could take your worries away!</string>
+    <string name="confident_start_breathwork">Start Breathwork</string>
+    <string name="confident_later">Maybe Later</string>
+    <string name="confident_intro_guide">Please place yourself in a relaxing position. Bring focus to your breath and ignore all the voices in your head. Follow my guidance to breathe in, hold breath, and breathe out. It is totally okay if you couldn\'t follow all the way, just do what is best for you.</string>
+
+    <string name="confident_cycle_fmt">Cycle %1$d of %2$d</string>
+    <string name="confident_phase_inhale">Breathe in through your nose</string>
+    <string name="confident_phase_hold">Hold your breath</string>
+    <string name="confident_phase_exhale">Breathe out through your mouth.</string>
+
+    <string name="confident_quit_button">Quit</string>
+    <string name="confident_quit_title">Are you sure you want to quit?</string>
+    <string name="confident_quit_body">You are doing a great job with the breathwork, and it would be great if you could stay.</string>
+    <string name="confident_quit_stay">Stay</string>
+    <string name="confident_quit_confirm">Quit Anyway</string>
+    <string name="confident_quit_farewell">Seems like you have got what you need! I hope you be full of confidence for anything!</string>
+
+    <string name="confident_complete_message">Congratulations on successfully finishing the breathwork! Take a moment to reflect into yourself, do you feel more clear-minded? You got all the confidence and power within you all the time. Use your confidence superpower!</string>
+    <string name="confident_repeat_button">Repeat Breathwork</string>
+    <string name="confident_done_button">Back to Today\'s Superpowers</string>
+    <string name="confident_active_banner">You are SuperConfidenting! Keep it up!</string>
+
+    <string name="focused_intro_guide">Pick one clear micro-goal and commit to it without distractions. Once you start, stay locked in until the timer finishes—you have everything you need to get this done.</string>
+    <string name="focused_goal_label">What is your micro-goal?</string>
+    <string name="focused_goal_placeholder">e.g., Finish 5 practice problems</string>
+    <string name="focused_duration_label">Choose sprint duration</string>
+    <string name="focused_duration_15m">15 min</string>
+    <string name="focused_duration_25m">25 min</string>
+    <string name="focused_duration_45m">45 min</string>
+    <string name="focused_start_button">Lock In &amp; Start</string>
+    <string name="focused_locked_hint">Stay focused—screen stays locked until your micro-goal finishes.</string>
+    <string name="focused_complete_message">Congratulations on completing your micro-goal! You stayed locked in and proved what focused effort can do. Take a breath, appreciate your progress, and decide what is next.</string>
+    <string name="focused_another_goal_button">Set Another Micro-Goal</string>
+    <string name="focused_done_button">Back to Today\'s Superpowers</string>
+
+    <string name="fun_intro_guide">Time to recharge your energy! Spin for a spontaneous fun quest—step outside, connect with someone, or try something playful. Start the timer whenever you are ready to jump in.</string>
+    <string name="fun_quest_header">Your Fun Quest</string>
+    <string name="fun_shuffle_button">Shuffle Another Quest</string>
+    <string name="fun_complete_quest_button">Quest Completed!</string>
+    <string name="fun_complete_message">Awesome job making time for fun! Stepping away to enjoy the moment boosts creativity and mood. Want to spin another quest or head back to Today\'s Superpowers?</string>
+    <string name="fun_new_quest_button">Spin Another Quest</string>
+    <string name="fun_done_button">Back to Today\'s Superpowers</string>
+    <string name="fun_location_fmt">Current coordinates: %1$.4f, %2$.4f</string>
+
+    <string name="fun_quest_1">Call or text the second person in your recent calls just to say hi.</string>
+    <string name="fun_quest_2">Step outside and go get your favorite pastry or warm drink nearby.</string>
+    <string name="fun_quest_3">Look up the most-watched movie of 2026 and watch its trailer or first 15 minutes.</string>
+    <string name="fun_quest_4">Take a 10-minute walk around your block and snap a photo of one cool detail you usually miss.</string>
+    <string name="fun_quest_5">Put on a song you loved three years ago and listen without checking your phone.</string>
+    <string name="fun_quest_6">Draw a quick 60-second doodle of whatever is sitting right in front of you.</string>
+    <string name="fun_quest_7">Visit a nearby park bench or sunny spot and spend 5 minutes people-watching.</string>
+    <string name="fun_quest_8">Send a voice note with a random fun fact or terrible joke to a close friend.</string>
 </resources>
