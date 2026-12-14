@@ -86,4 +86,10 @@
     <string name="fun_quest_6">Draw a quick 60-second doodle of whatever is sitting right in front of you.</string>
     <string name="fun_quest_7">Visit a nearby park bench or sunny spot and spend 5 minutes people-watching.</string>
     <string name="fun_quest_8">Send a voice note with a random fun fact or terrible joke to a close friend.</string>
+
+    <string name="sun_breath_canvas_description">Sun breathwork visualization</string>
+    <string name="power_ring_canvas_description">Progress ring showing remaining time</string>
+    <string name="summary_bar_chart_description">Bar chart showing usage summary</string>
+    <string name="duration_hours_minutes_fmt">%1$dh %2$02dm</string>
+    <string name="duration_minutes_seconds_fmt">%1$02d:%2$02d</string>
 </resources>

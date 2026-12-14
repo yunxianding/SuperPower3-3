@@ -11,8 +11,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.example.superpower33.R
 
 @Composable
 fun PowerRingCanvas(
@@ -25,9 +29,14 @@ fun PowerRingCanvas(
     trackColor: Color = MaterialTheme.colorScheme.surfaceVariant
 ) {
     val clamped = progress.coerceIn(0f, 1f)
+    val ringDescription = stringResource(R.string.power_ring_canvas_description)
     Box(
         contentAlignment = Alignment.Center,
-        modifier = modifier.size(ringSize)
+        modifier = modifier
+            .size(ringSize)
+            .semantics {
+                contentDescription = ringDescription
+            }
     ) {
         Canvas(modifier = Modifier.size(ringSize)) {
             val strokePx = strokeWidth.toPx()

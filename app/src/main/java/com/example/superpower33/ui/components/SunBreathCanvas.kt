@@ -8,8 +8,12 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.example.superpower33.R
 
 enum class BreathPhase {
     INHALE,
@@ -33,10 +37,15 @@ fun SunBreathCanvas(
 
     val orangeCircleColor = Color(0xFFFF8A4C)
     val yellowCircleColor = Color(0xFFFFE460)
+    val canvasDescription = stringResource(R.string.sun_breath_canvas_description)
 
     Box(
         contentAlignment = Alignment.Center,
-        modifier = modifier.size(size)
+        modifier = modifier
+            .size(size)
+            .semantics {
+                contentDescription = canvasDescription
+            }
     ) {
         Canvas(modifier = Modifier.size(size)) {
             val center = Offset(this.size.width / 2f, this.size.height / 2f)

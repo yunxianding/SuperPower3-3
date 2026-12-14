@@ -14,7 +14,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import com.example.superpower33.R
 import com.example.superpower33.data.model.UsageSummaryPoint
 
 @Composable
@@ -27,8 +31,15 @@ fun SummaryBarChart(
     val maxSeconds = (points.maxOf { it.secondsUsed }).coerceAtLeast(1)
     val barColor = MaterialTheme.colorScheme.primary
     val trackColor = MaterialTheme.colorScheme.surfaceVariant
+    val chartDescription = stringResource(R.string.summary_bar_chart_description)
 
-    Column(modifier = modifier.fillMaxWidth()) {
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .semantics {
+                contentDescription = chartDescription
+            }
+    ) {
         Canvas(
             modifier = Modifier
                 .fillMaxWidth()
